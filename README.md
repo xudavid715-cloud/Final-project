@@ -2,10 +2,11 @@
 
 **David Xu · ECON 3916 Final Project · Northeastern University · December 2026**
 
+| | |
+|---|---|
+| **Live dashboard** | PASTE YOUR STREAMLIT LINK HERE |
+| **3-minute video** | https://youtu.be/3EuhJj_eiyQ |
 | **Report (PDF)** | [Final_Report.pdf](Final_Report.pdf) (also submitted on Canvas) |
-
-https://youtu.be/3EuhJj_eiyQ 
-![Dashboard](figures/dashboard.png)
 
 ## The question
 
