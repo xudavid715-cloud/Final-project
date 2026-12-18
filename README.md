@@ -2,11 +2,7 @@
 
 **David Xu · ECON 3916 Final Project · Northeastern University · December 2026**
 
-| | |
-|---|---|
-| **Live dashboard** | **STREAMLIT_URL_HERE** |
-| **3-minute video** | **VIDEO_URL_HERE** |
-| **Report (PDF)** | `report/` (also submitted on Canvas) |
+| **Report (PDF)** | [Final_Report.pdf](Final_Report.pdf) (also submitted on Canvas) |
 
 ![Dashboard](figures/dashboard.png)
 
