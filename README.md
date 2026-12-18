@@ -4,6 +4,7 @@
 
 | **Report (PDF)** | [Final_Report.pdf](Final_Report.pdf) (also submitted on Canvas) |
 
+https://youtu.be/3EuhJj_eiyQ 
 ![Dashboard](figures/dashboard.png)
 
 ## The question
