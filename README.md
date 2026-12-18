@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Live dashboard** | [PASTE YOUR STREAMLIT LINK HERE](https://bikeshare-forecast-xu.streamlit.app/) |
+| **Live dashboard** | (https://bikeshare-forecast-xu.streamlit.app/) |
 | **3-minute video** | https://youtu.be/3EuhJj_eiyQ |
 | **Report (PDF)** | [Final_Report.pdf](Final_Report.pdf) (also submitted on Canvas) |
 
